@@ -1,0 +1,273 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #0b1120;
+  color: #e5e7eb;
+  padding: 32px 16px;
+}
+
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cabecalhoTitulo {
+  margin-bottom: 4px;
+  text-align: center;
+}
+
+.rotuloPainel,
+.rotuloSecao {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #60a5fa;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.rotuloHistorico {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #60a5fa;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.gradeFormulario {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.gradeFormulario .barraAcoes {
+  grid-column: 1 / -1;
+}
+
+h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #f3f4f6;
+  margin-bottom: 6px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #f3f4f6;
+}
+
+.descricaoCabecalho {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.secaoMovimentacao,
+.secaoEstoque,
+.secaoHistorico {
+  background-color: #111827;
+  border: 1px solid #273449;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.cartaoCabecalho {
+  margin-bottom: 18px;
+}
+
+
+.espacoEntre {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.contadorRegistros {
+  font-size: 13px;
+  font-weight: 600;
+  color: #cbd5e1;
+  background-color: #1f2937;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.campoFormulario {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #d1d5db;
+}
+
+label small {
+  font-weight: 400;
+  color: #9ca3af;
+}
+
+input,
+select {
+  padding: 10px 12px;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #0b1220;
+  color: #e5e7eb;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: #60a5fa;
+}
+
+.barraAcoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.botao {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s, background-color 0.2s;
+}
+
+.botao:hover {
+  opacity: 0.9;
+}
+
+.botaoPrimario {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.botaoSecundario {
+  background-color: #1f2937;
+  color: #e5e7eb;
+  border: 1px solid #374151;
+}
+
+.botaoPerigo {
+  background-color: #3f1d24;
+  color: #fca5a5;
+}
+
+.botaoTransparente {
+  background-color: transparent;
+  color: #cbd5e1;
+  border: 1px dashed #475569;
+}
+
+.botaoPequeno {
+  padding: 6px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+.mensagemFeedback {
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.mensagemSucesso {
+  background-color: #123527;
+  color: #86efac;
+  border: 1px solid #1f6b46;
+}
+
+.mensagemErro {
+  background-color: #3f1d24;
+  color: #fca5a5;
+  border: 1px solid #7f2935;
+}
+
+.caixaTabela {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 12px 10px;
+  border-bottom: 1px solid #273449;
+}
+
+th {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #9ca3af;
+  background-color: #1f2937;
+}
+
+tbody tr:hover {
+  background-color: #172033;
+}
+
+.selo {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.seloEntrada {
+  background-color: #123527;
+  color: #86efac;
+}
+
+.seloSaida {
+  background-color: #3d2c12;
+  color: #fcd34d;
+}
+
+.acoesLinha {
+  display: flex;
+  gap: 6px;
+}
+
+.estadoVazio {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 14px;
+  padding: 20px 0 6px;
+}
+
+.oculto {
+  display: none !important;
+}
